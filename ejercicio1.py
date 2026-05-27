@@ -1,0 +1,3 @@
+config_server = ("192.168.10.5", 8080, True)
+puerto = config_server[1]
+print(f"Servidor configurado en el puerto: {puerto}")
